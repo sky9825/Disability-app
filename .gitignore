@@ -1,0 +1,43 @@
+# Dependencies
+/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+npm-errors.log
+
+# Expo / React Native
+.expo/
+*.jks
+*.p12
+*.key
+*.orig.*
+*.keystore
+android/keyboxes/
+# iOS build artifacts
+ios/build/
+# Android build artifacts
+android/build/
+android/.gradle/
+*.apk
+*.aab
+
+# Temporary files & macOS/Windows System Files
+**/*.log
+**/*.cache
+**/*.tmp
+.DS_Store
+Thumbs.db  # Windows thumbnail database
+
+# Aggressive System Ignores (CRUCIAL FIX FOR YOUR ERROR)
+# Ignore common Windows application data/cache folders that might accidentally be included
+/AppData
+/Library
+# ... existing ignores
+
+# CRITICAL FIX: Ignore local native folders to force EAS to use app.json
+/android
+/ios
+# Environment variables
+server/.env
